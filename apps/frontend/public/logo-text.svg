@@ -1,6 +1,0 @@
-<svg width="190" height="40" viewBox="0 0 190 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="0" y="4" width="32" height="32" rx="8" fill="#047857"/>
-  <path d="M10 25c0-5 2.7-8 6.8-8 3.6 0 5.8 2.3 5.8 5.3 0 2.7-1.8 4.7-4.7 4.7-1.4 0-2.3-.7-2.3-1.8 0-.9.6-1.6 1.5-1.8l.3-2.3c.2-1.6-.6-2.6-1.9-2.6-1.7 0-2.9 1.5-2.9 4.2 0 4.1 2.4 6.7 6.3 6.7h1.2v2h-1.3C13.2 31.4 10 27.8 10 25z" fill="#ffffff"/>
-  <circle cx="23" cy="9" r="3" fill="#fbbf24"/>
-  <text x="38" y="27" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="800" fill="#ffffff">SplitChey <tspan fill="#34d399">Post</tspan></text>
-</svg>
